@@ -2,90 +2,110 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <title>Minimercado Conceito - Início</title>
+  <title>Minimercado Conceito - Produtos</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Site do Minimercado Conceito">
+  <meta name="description" content="Produtos do Minimercado Conceito">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Produtos</h1>
-    <audio src="Jazz_tema_mercado.mp3" controls>   </audio>
-    <nav aria-label="Navegação principal">
-      <a href="index.html">Início</a> |
-      <a href="produtos.html" aria-current="page">Produtos</a> |
-      <a href="servicos.html">Serviços</a> |
-      <a href="contato.html">Contato</a>
-    </nav>
-    <hr>
+  <header class="fixed-top bg-light p-3 shadow-sm">
+    <div class="container d-flex justify-content-between align-items-center">
+      <h1 class="h3 mb-0">Produtos</h1>
+      <nav aria-label="Navegação principal">
+        <a href="index.html" class="me-3">Início</a>
+        <a href="produtos.html" class="me-3" aria-current="page">Produtos</a>
+        <a href="servicos.html" class="me-3">Serviços</a>
+        <a href="contato.html" class="me-3">Contato</a>
+        <a href="cadastro.html">Cadastro</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <!-- Categoria 1: Hortifruti -->
-    <section aria-labelledby="hortifruti">
-      <h2 id="hortifruti">Hortifruti</h2>
-      <article>
-        <h3>Maçã(1kg)</h3>
-        <img src="imagens/maca-gala.jpg" alt="Maçãs Gala vermelhas" width="240" height="160">
-        <p>Frescas e selecionadas, a melhor da região!</p>
-        <p><strong>Preço:</strong> R$ 9,50</p>
-      </article>
-      <article>
-        <h3>Banana Prata (1kg)</h3>
-        <img src="imagens/banana-prata.jpg" alt="Cachos de banana prata" width="240" height="160">
-        <p>Banana top! Selecionada!</p>
-        <p><strong>Preço:</strong> R$ 3,50</p>
-      </article>
-      <hr>
+  <main class="container mt-5">
+    <section class="mb-4" aria-labelledby="hortifruti">
+      <h2 id="hortifruti" class="mb-3">Hortifruti</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="imagens/maca-gala.jpg" class="card-img-top" alt="Maçãs Gala vermelhas, 1 quilo">
+            <div class="card-body">
+              <h3 class="h5 card-title">Maçã (1 kg)</h3>
+              <p class="card-text">Frescas e selecionadas, a melhor da região.</p>
+              <p class="fw-bold">R$ 9,50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="imagens/banana-prata.jpg" class="card-img-top" alt="Cachos de banana prata, 1 quilo">
+            <div class="card-body">
+              <h3 class="h5 card-title">Banana Prata (1 kg)</h3>
+              <p class="card-text">Selecionadas e saborosas.</p>
+              <p class="fw-bold">R$ 3,50</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-        <!-- Categoria 2: Bebidas -->
-    <section aria-labelledby="bebidas">
-      <h2 id="bebidas">Bebidas</h2>
-      <article>
-        <h3>Água Mineral (1,5L)</h3>
-        <img src="imagens/agua-15l.jpg" alt="Garrafa de água mineral 1,5 litro" width="240" height="240">
-        <p>Sem gás, ideal para o dia a dia, para se manter hidratado.</p>
-        <p><strong>Preço:</strong> R$ 3,90</p>
-      </article>
-      <article>
-        <h3>Energético monster</h3>
-        <img src="imagens/monster.jpg" alt="Lata de 473ml" width="240" height="160">
-        <p>Bebida favorita dos programadores</p>
-        <p><strong>Preço:</strong> R$ 12,90</p>
-      </article>
-      <hr>
+    <section class="mb-4" aria-labelledby="bebidas">
+      <h2 id="bebidas" class="mb-3">Bebidas</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="imagens/agua-15l.jpg" class="card-img-top" alt="Garrafa de água mineral sem gás de um litro e meio">
+            <div class="card-body">
+              <h3 class="h5 card-title">Água Mineral (1,5 L)</h3>
+              <p class="card-text">Ideal para se manter hidratado.</p>
+              <p class="fw-bold">R$ 3,90</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="imagens/monster.jpg" class="card-img-top" alt="Lata de energético de 473 mililitros">
+            <div class="card-body">
+              <h3 class="h5 card-title">Energético Monster</h3>
+              <p class="card-text">Preferido por programadores.</p>
+              <p class="fw-bold">R$ 12,90</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Categoria 3: Congelados -->
-    <section aria-labelledby="congelados">
-      <h2 id="congelados">Congelados</h2>
-      <article>
-        <h3>Lasanha Bolonhesa 1kg</h3>
-        <img src="imagens/lasanha.jpg" alt="Lasanha Bolonhesa 1KG" width="240" height="160">
-        <p>Prática e gostosa.</p>
-        <p><strong>Preço:</strong> R$ 12,90</p>
-      </article>
-      <article>
-        <h3>Mac'n Cheese 300g</h3>
-        <img src="imagens/mac.jpg" alt="Mac'n Cheese 300g" width="240" height="160">
-        <p>Sabor cheddar, delicioso e prático para o dia a dia.</p>
-        <p><strong>Preço:</strong> R$ 15,00</p>
-      </article>
-      <hr>
+    <section class="mb-4" aria-labelledby="congelados">
+      <h2 id="congelados" class="mb-3">Congelados</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="imagens/lasanha.jpg" class="card-img-top" alt="Lasanha à bolonhesa de um quilo, congelada">
+            <div class="card-body">
+              <h3 class="h5 card-title">Lasanha Bolonhesa (1 kg)</h3>
+              <p class="card-text">Prática e saborosa.</p>
+              <p class="fw-bold">R$ 12,90</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100">
+            <img src="imagens/mac.jpg" class="card-img-top" alt="Mac and Cheese de 300 gramas, congelado">
+            <div class="card-body">
+              <h3 class="h5 card-title">Mac'n Cheese (300 g)</h3>
+              <p class="card-text">Cheddar cremoso e rápido de preparar.</p>
+              <p class="fw-bold">R$ 15,00</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
-
   </main>
 
-   <footer>
-    <p id="contato">
-      © 2025 Minimercado Conceito — Contato: (00) 0000-0000 — fabiogsergio@gmail.com
-    </p>
-    <nav aria-label="Links do rodapé">
-      <a href="index.html">Início</a> |
-      <a href="produtos.html">Produtos</a> |
-      <a href="servicos.html">Serviços</a> |
-      <a href="contato.html">Contato</a>
-    </nav>
+  <footer>
+    <p>© 2025 Minimercado Conceito — Contato: (00) 0000-0000 — email@minimercado.com</p>
   </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
