@@ -2,75 +2,77 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <title>Minimercado Conceito - Início</title>
+  <title>Minimercado Conceito - Contato</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Site do Minimercado Conceito">
+  <meta name="description" content="Contato do Minimercado Conceito">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Contato</h1>
-    <audio src="Jazz_tema_mercado.mp3" controls>   </audio>
-    <nav aria-label="Navegação principal">
-      <a href="index.html">Início</a> |
-      <a href="produtos.html">Produtos</a> |
-      <a href="servicos.html">Serviços</a> |
-      <a href="contato.html" aria-current="page">Contato</a>
-    </nav>
-    <hr>
+  <header class="fixed-top bg-light p-3 shadow-sm">
+    <div class="container d-flex justify-content-between align-items-center">
+      <h1 class="h3 mb-0">Contato</h1>
+      <nav aria-label="Navegação principal">
+        <a href="index.html" class="me-3">Início</a>
+        <a href="produtos.html" class="me-3">Produtos</a>
+        <a href="servicos.html" class="me-3">Serviços</a>
+        <a href="contato.html" class="me-3" aria-current="page">Contato</a>
+        <a href="cadastro.html">Cadastro</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section aria-labelledby="informacoes">
-      <h2 id="informacoes">Informações de contato</h2>
+  <main class="container mt-5">
+    <section class="mb-3" aria-labelledby="informacoes">
+      <h2 id="informacoes">Informações</h2>
       <p><strong>Telefone:</strong> (00) 0000-0000</p>
       <p><strong>E-mail:</strong> <a href="mailto:email@minimercado.com">email@minimercado.com</a></p>
-      <p><strong>Endereço:</strong> Rua conceitual, 123 – Bairro – Cidade/UF</p>
+      <p><strong>Endereço:</strong> Rua Conceitual, 123 – Bairro – Cidade/UF</p>
     </section>
 
-    <section aria-labelledby="horarios">
-      <h2 id="horarios">Horário de atendimento</h2>
+    <section class="mb-4" aria-labelledby="horarios">
+      <h2 id="horarios">Horários</h2>
       <ul>
-        <li>Segunda a Sexta: 08:00 às 16:00</li>
-        <li>Sábado: 08:00 às 12:00</li>
-        <li>Domingo e feriados: fechado</li>
+        <li>Seg a Sex: 08:00–16:00</li>
+        <li>Sábado: 08:00–12:00</li>
+        <li>Domingo/feriados: fechado</li>
       </ul>
     </section>
 
-    <section aria-labelledby="formulario">
+    <section class="mb-4" aria-labelledby="formulario">
       <h2 id="formulario">Envie uma mensagem</h2>
-      <form action="mailto:email@minimercado.com" method="post" enctype="text/plain">
-        <fieldset>
-          <legend>Seus dados</legend>
-
-          <label for="nome">Nome *</label><br>
-          <input type="text" id="nome" name="Nome" required><br><br>
-
-          <label for="email">E-mail *</label><br>
-          <input type="email" id="email" name="Email" required><br><br>
-
-          <label for="telefone">Telefone</label><br>
-          <input type="tel" id="telefone" name="Telefone" placeholder="(00) 0000-0000"><br><br>
-        </fieldset>
-
-        <fieldset>
-          <legend>Mensagem</legend>
-
-          <label for="assunto">Assunto *</label><br>
-          <input type="text" id="assunto" name="Assunto" required><br><br>
-
-          <label for="mensagem">Mensagem *</label><br>
-          <textarea id="mensagem" name="Mensagem" rows="6" required></textarea><br><br>
-        </fieldset>
-
-        <button type="submit">Enviar</button>
-        <button type="reset">Limpar</button>
+      <form class="row g-3" action="mailto:email@minimercado.com" method="post" enctype="text/plain">
+        <div class="col-md-6">
+          <label for="nome" class="form-label">Nome *</label>
+          <input type="text" id="nome" name="Nome" class="form-control" required placeholder="Seu nome">
+        </div>
+        <div class="col-md-6">
+          <label for="email" class="form-label">E-mail *</label>
+          <input type="email" id="email" name="Email" class="form-control" required placeholder="voce@exemplo.com">
+        </div>
+        <div class="col-md-6">
+          <label for="telefone" class="form-label">Telefone</label>
+          <input type="tel" id="telefone" name="Telefone" class="form-control" placeholder="(00) 0000-0000">
+        </div>
+        <div class="col-12">
+          <label for="assunto" class="form-label">Assunto *</label>
+          <input type="text" id="assunto" name="Assunto" class="form-control" required>
+        </div>
+        <div class="col-12">
+          <label for="mensagem" class="form-label">Mensagem *</label>
+          <textarea id="mensagem" name="Mensagem" class="form-control" rows="6" required></textarea>
+        </div>
+        <div class="col-12">
+          <button type="submit" class="btn btn-primary">Enviar</button>
+          <button type="reset" class="btn btn-secondary">Limpar</button>
+        </div>
       </form>
     </section>
 
-    <section aria-labelledby="localizacao">
+    <section class="mb-4" aria-labelledby="localizacao">
       <h2 id="localizacao">Localização</h2>
       <p>
-        <a href="https://maps.google.com/?q=Rua+Conceito,+123,+Cidade,+UF" target="_blank" rel="noopener">
+        <a class="btn btn-outline-primary" href="https://maps.google.com/?q=Rua+Conceito,+123,+Cidade,+UF" target="_blank" rel="noopener">
           Ver no mapa
         </a>
       </p>
@@ -78,5 +80,9 @@
   </main>
 
   <footer>
-    <hr>
-    <p>© 2025 Minimercado Conceito —
+    <p>© 2025 Minimercado Conceito — Contato: (00) 0000-0000 — email@minimercado.com</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
